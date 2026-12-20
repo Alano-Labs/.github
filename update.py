@@ -46,9 +46,10 @@ def render(records):
         '　·　<a href="https://github.com/orgs/Alano-Labs/repositories">浏览 Fork</a>'
         '　·　<a href="https://github.com/Alano-Labs/.github/actions/workflows/profile.yml">同步记录</a></p>',
         "",
-        "| 上游项目 | 提交 PR | 已合并 | 进行中 | 关闭未合并 |",
-        "| :---: | :---: | :---: | :---: | :---: |",
-        f"| **{len(projects)}** | **{merged+opened+closed}** | **{merged}** | **{opened}** | **{closed}** |",
+        '<p align="center">',
+        f"<b>{len(projects)}</b>&nbsp;个项目　·　<b>{merged+opened+closed}</b>&nbsp;个 PR　·　"
+        f"<b>{merged}</b>&nbsp;已合并　·　<b>{opened}</b>&nbsp;进行中　·　<b>{closed}</b>&nbsp;关闭未合并",
+        "</p>",
         "",
         "## 已合并的改进", "",
         "**[Horizon](https://github.com/horizon-rust/horizon)　·　Windows 测试兼容性**<br>",

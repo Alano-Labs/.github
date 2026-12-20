@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://github.com/Alano-ai"><b>Alano-ai</b></a> 的开源协作记录　·　<a href="https://github.com/orgs/Alano-Labs/repositories">浏览 Fork</a>　·　<a href="https://github.com/Alano-Labs/.github/actions/workflows/profile.yml">同步记录</a></p>
 
-| 上游项目 | 提交 PR | 已合并 | 进行中 | 关闭未合并 |
-| :---: | :---: | :---: | :---: | :---: |
-| **5** | **12** | **2** | **7** | **3** |
+<p align="center">
+<b>5</b>&nbsp;个项目　·　<b>12</b>&nbsp;个 PR　·　<b>2</b>&nbsp;已合并　·　<b>7</b>&nbsp;进行中　·　<b>3</b>&nbsp;关闭未合并
+</p>
 
 ## 已合并的改进
 
