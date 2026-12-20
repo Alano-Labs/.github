@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title">
+<title id="title">Alano-Labs · Open source contributions</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#080e21"/><stop offset=".55" stop-color="#141b3b"/><stop offset="1" stop-color="#332656"/></linearGradient>
+  <linearGradient id="land"><stop stop-color="#65f9dc"/><stop offset=".48" stop-color="#60bcfa"/><stop offset="1" stop-color="#ca9aff"/></linearGradient>
+  <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#fff4ce"/><stop offset=".58" stop-color="#ffa9a1"/><stop offset="1" stop-color="#bb85ff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#fc889b" stop-opacity=".5"/><stop offset="1" stop-color="#f77ecd" stop-opacity="0"/></radialGradient>
+  <pattern id="stars" width="164" height="113" patternUnits="userSpaceOnUse"><circle cx="45" cy="56" r="1" fill="#9dc3ff"/><circle cx="85" cy="92" r="1.5" fill="#fff"/><circle cx="122" cy="19" r=".9" fill="#fff"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="300" fill="url(#sky)"/>
+<rect x="534" width="680" height="300" fill="url(#stars)" opacity=".6"/>
+<circle cx="920" cy="152" r="238" fill="url(#halo)"/>
+<circle cx="920" cy="152" r="92" fill="url(#dawn)"/>
+<g fill="none" stroke="#ffeddf" opacity=".38"><circle cx="920" cy="152" r="106"/><circle cx="920" cy="152" r="113" stroke-dasharray="1 8"/></g>
+<path fill="#222045" d="M488 300 Q640 62 827 161 T1200 87 V300Z"/>
+<g stroke="url(#land)" fill="none">
+<path opacity="0.80" d="M488 300 Q640 62 827 161 T1200 87"/>
+<path opacity="0.77" d="M488 304 Q640 73 827 167 T1200 93"/>
+<path opacity="0.73" d="M488 308 Q640 84 827 173 T1200 99"/>
+<path opacity="0.70" d="M488 312 Q640 95 827 179 T1200 105"/>
+<path opacity="0.66" d="M488 316 Q640 106 827 185 T1200 111"/>
+<path opacity="0.63" d="M488 320 Q640 117 827 191 T1200 117"/>
+<path opacity="0.59" d="M488 324 Q640 128 827 197 T1200 123"/>
+<path opacity="0.56" d="M488 328 Q640 139 827 203 T1200 129"/>
+<path opacity="0.52" d="M488 332 Q640 150 827 209 T1200 135"/>
+<path opacity="0.48" d="M488 336 Q640 161 827 215 T1200 141"/>
+<path opacity="0.45" d="M488 340 Q640 172 827 221 T1200 147"/>
+<path opacity="0.42" d="M488 344 Q640 183 827 227 T1200 153"/>
+<path opacity="0.38" d="M488 348 Q640 194 827 233 T1200 159"/>
+<path opacity="0.34" d="M488 352 Q640 205 827 239 T1200 165"/>
+<path opacity="0.31" d="M488 356 Q640 216 827 245 T1200 171"/>
+<path opacity="0.28" d="M488 360 Q640 227 827 251 T1200 177"/>
+<path opacity="0.24" d="M488 364 Q640 238 827 257 T1200 183"/>
+<path opacity="0.20" d="M488 368 Q640 249 827 263 T1200 189"/>
+<path opacity="0.17" d="M488 372 Q640 260 827 269 T1200 195"/>
+<path opacity="0.14" d="M488 376 Q640 271 827 275 T1200 201"/>
+</g>
+<path fill="#0b1630" d="M0 252 C438 351 547 202 731 229 S1012 79 1200 159 V310 H0Z"/>
+<g stroke="url(#land)" stroke-width="1.6" fill="none">
+<path opacity="1.00" d="M0 252 C438 351 547 202 731 229 S1012 79 1200 159"/>
+<path opacity="0.96" d="M0 260 C438 349 547 209 731 234 S1012 90 1200 166"/>
+<path opacity="0.93" d="M0 268 C438 347 547 216 731 239 S1012 101 1200 173"/>
+<path opacity="0.90" d="M0 276 C438 345 547 223 731 244 S1012 112 1200 180"/>
+<path opacity="0.86" d="M0 284 C438 343 547 230 731 249 S1012 123 1200 187"/>
+<path opacity="0.82" d="M0 292 C438 341 547 237 731 254 S1012 134 1200 194"/>
+<path opacity="0.79" d="M0 300 C438 339 547 244 731 259 S1012 145 1200 201"/>
+<path opacity="0.76" d="M0 308 C438 337 547 251 731 264 S1012 156 1200 208"/>
+<path opacity="0.72" d="M0 316 C438 335 547 258 731 269 S1012 167 1200 215"/>
+<path opacity="0.68" d="M0 324 C438 333 547 265 731 274 S1012 178 1200 222"/>
+<path opacity="0.65" d="M0 332 C438 331 547 272 731 279 S1012 189 1200 229"/>
+<path opacity="0.61" d="M0 340 C438 329 547 279 731 284 S1012 200 1200 236"/>
+<path opacity="0.58" d="M0 348 C438 327 547 286 731 289 S1012 211 1200 243"/>
+<path opacity="0.54" d="M0 356 C438 325 547 293 731 294 S1012 222 1200 250"/>
+<path opacity="0.51" d="M0 364 C438 323 547 300 731 299 S1012 233 1200 257"/>
+<path opacity="0.47" d="M0 372 C438 321 547 307 731 304 S1012 244 1200 264"/>
+<path opacity="0.44" d="M0 380 C438 319 547 314 731 309 S1012 255 1200 271"/>
+<path opacity="0.40" d="M0 388 C438 317 547 321 731 314 S1012 266 1200 278"/>
+<path opacity="0.37" d="M0 396 C438 315 547 328 731 319 S1012 277 1200 285"/>
+<path opacity="0.33" d="M0 404 C438 313 547 335 731 324 S1012 288 1200 292"/>
+<path opacity="0.30" d="M0 412 C438 311 547 342 731 329 S1012 299 1200 299"/>
+<path opacity="0.26" d="M0 420 C438 309 547 349 731 334 S1012 310 1200 306"/>
+</g>
+<g fill="#10172c" stroke="#a4fff1" stroke-width="3"><circle cx="731" cy="229" r="6"/><circle cx="827" cy="161" r="6"/><circle cx="964" cy="174" r="5"/></g>
+<g fill="#fafaff" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="69" y="154" font-size="94" font-weight="700" letter-spacing="-4">Alano-Labs</text>
+<text x="75" y="204" fill="#93efea" font-size="21" font-weight="600" letter-spacing="5">OPEN SOURCE CONTRIBUTIONS</text>
+</g></g></svg>

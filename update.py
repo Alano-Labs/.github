@@ -40,24 +40,52 @@ def render(records):
         sum(len(p[key]) for p in projects.values()) for key in ("merged", "open", "closed")
     ]
     lines = [
-        "# Alano-Labs", "",
-        "这里收录 [Alano-ai](https://github.com/Alano-ai) 参与的开源项目。"
-        "组织内的 Fork 用于开发和验证，点击项目名可访问上游仓库。", "",
+        '![Alano-Labs · 开源协作](https://raw.githubusercontent.com/Alano-Labs/.github/main/profile/cover.svg)',
+        "",
+        '<p align="center"><a href="https://github.com/Alano-ai"><b>Alano-ai</b></a> 的开源协作记录'
+        '　·　<a href="https://github.com/orgs/Alano-Labs/repositories">浏览 Fork</a>'
+        '　·　<a href="https://github.com/Alano-Labs/.github/actions/workflows/profile.yml">同步记录</a></p>',
+        "",
+        "| 上游项目 | 提交 PR | 已合并 | 进行中 | 关闭未合并 |",
+        "| :---: | :---: | :---: | :---: | :---: |",
+        f"| **{len(projects)}** | **{merged+opened+closed}** | **{merged}** | **{opened}** | **{closed}** |",
+        "",
         "## 已合并的改进", "",
-        "- [Horizon · Windows 测试兼容性](https://github.com/horizon-rust/horizon/pull/24928)"
-        " · 统一使用 UTF-8 读写测试文件，并在 Windows 上通过 Bash 执行测试脚本。",
-        "- [GitHub 中文化 · 成就页面](https://github.com/maboloshi/github-chinese/pull/887)"
-        " · 修正成就历史记录中的中文翻译。", "",
-        "## 公开协作记录", "",
-        f"**{len(projects)}** 个上游项目 · **{merged+opened+closed}** 个 PR · "
-        f"**{merged}** 已合并 · **{opened}** 进行中 · **{closed}** 已关闭未合并", "",
-        "| 上游项目 | 已合并 | 进行中 | 已关闭未合并 |", "|---|---|---|---|",
+        "**[Horizon](https://github.com/horizon-rust/horizon)　·　Windows 测试兼容性**<br>",
+        "服务器面板测试统一使用 UTF-8 读写文件，并在 Windows 上通过 Bash 运行测试脚本。"
+        "[查看改动 ↗](https://github.com/horizon-rust/horizon/pull/24928/files)", "",
+        "**[GitHub 中文化](https://github.com/maboloshi/github-chinese)　·　成就页面**<br>",
+        "修正成就历史中的访问状态和序数译文，让中文用户更容易读懂解锁记录。"
+        "[查看改动 ↗](https://github.com/maboloshi/github-chinese/pull/887/files)", "",
     ]
+    topics = {
+        "Chevey339/kelivo": {
+            "1752": "定时任务", "1754": "自定义请求头", "1755": "长名称换行",
+            "1756": "阅读位置恢复", "1760": "子智能体界面", "1761": "输入框首字母大写",
+        },
+        "tiagonmas/Windows-Loopback-Exemption-Manager": {"8": "Windows 11 界面与深色模式"},
+    }
+    if opened:
+        lines.extend(["## 正在协作", ""])
+        for repo, groups in sorted(projects.items()):
+            if not groups["open"]:
+                continue
+            links = []
+            for link in groups["open"]:
+                number = link.split("]")[0][2:]
+                label = topics.get(repo, {}).get(number, "#" + number)
+                links.append(link.replace("#" + number, label))
+            name = repo.split("/")[1].replace("-", " ")
+            lines.extend([f"**[{name}](https://github.com/{repo})**　·　" + " · ".join(links), ""])
+    lines.extend([
+        "---", "", "<details>", "<summary>展开全部 PR，按上游项目查看</summary>", "",
+        "| 上游项目 | 已合并 | 进行中 | 关闭未合并 |", "|---|---|---|---|",
+    ])
     for repo, groups in sorted(projects.items(), key=lambda pair: pair[0].lower()):
         cells = [" ".join(links) or "—" for links in groups.values()]
         lines.append(f"| [{repo}](https://github.com/{repo}) | " + " | ".join(cells) + " |")
-    lines.extend(["", "每日按 GitHub 公开 PR 更新，包含迁入组织前的贡献。"
-                  "[查看统计范围](https://github.com/Alano-Labs/.github/blob/main/update.py)", ""])
+    lines.extend(["", "</details>", "", "每天自动同步公开 PR，包含组织成立前的贡献。"
+                  "[统计范围](https://github.com/Alano-Labs/.github/blob/main/update.py)", ""])
     return "\n".join(lines)
 
 
