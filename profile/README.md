@@ -3,8 +3,8 @@
 <p align="center"><a href="https://github.com/Alano-ai"><b>Alano-ai</b></a> 的开源协作记录　·　<a href="https://github.com/orgs/Alano-Labs/repositories">浏览 Fork</a>　·　<a href="https://github.com/Alano-Labs/.github/actions/workflows/profile.yml">同步记录</a></p>
 
 <p align="center">
-<b>8</b>&nbsp;个项目　·　<b>12</b>&nbsp;个 PR　·　<b>6</b>&nbsp;个 Issue<br>
-PR　<b>2</b>&nbsp;已合并　·　<b>6</b>&nbsp;进行中　·　<b>4</b>&nbsp;关闭未合并
+<b>8</b>&nbsp;个项目　·　<b>18</b>&nbsp;个 PR　·　<b>6</b>&nbsp;个 Issue<br>
+PR　<b>2</b>&nbsp;已合并　·　<b>12</b>&nbsp;进行中　·　<b>4</b>&nbsp;关闭未合并
 <br>Issue　<b>3</b>&nbsp;提出　·　<b>3</b>&nbsp;参与讨论
 </p>
 
@@ -42,6 +42,10 @@ PR　<b>2</b>&nbsp;已合并　·　<b>6</b>&nbsp;进行中　·　<b>4</b>&nbsp
 
 **[kelivo](https://github.com/Chevey339/kelivo)**　·　[输入框首字母大写](https://github.com/Chevey339/kelivo/pull/1761) · [子智能体界面](https://github.com/Chevey339/kelivo/pull/1760) · [阅读位置恢复](https://github.com/Chevey339/kelivo/pull/1756) · [长名称换行](https://github.com/Chevey339/kelivo/pull/1755) · [自定义请求头](https://github.com/Chevey339/kelivo/pull/1754)
 
+**[github chinese](https://github.com/maboloshi/github-chinese)**　·　[#902](https://github.com/maboloshi/github-chinese/pull/902) · [#901](https://github.com/maboloshi/github-chinese/pull/901) · [#900](https://github.com/maboloshi/github-chinese/pull/900) · [#899](https://github.com/maboloshi/github-chinese/pull/899) · [#898](https://github.com/maboloshi/github-chinese/pull/898)
+
+**[openclaw](https://github.com/openclaw/openclaw)**　·　[#233182](https://github.com/openclaw/openclaw/pull/233182)
+
 **[Windows Loopback Exemption Manager](https://github.com/tiagonmas/Windows-Loopback-Exemption-Manager)**　·　[Windows 11 界面与深色模式](https://github.com/tiagonmas/Windows-Loopback-Exemption-Manager/pull/8)
 
 ---
@@ -53,7 +57,8 @@ PR　<b>2</b>&nbsp;已合并　·　<b>6</b>&nbsp;进行中　·　<b>4</b>&nbsp
 |---|---|---|---|
 | [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | — | [#1761](https://github.com/Chevey339/kelivo/pull/1761) [#1760](https://github.com/Chevey339/kelivo/pull/1760) [#1756](https://github.com/Chevey339/kelivo/pull/1756) [#1755](https://github.com/Chevey339/kelivo/pull/1755) [#1754](https://github.com/Chevey339/kelivo/pull/1754) | [#1753](https://github.com/Chevey339/kelivo/pull/1753) [#1752](https://github.com/Chevey339/kelivo/pull/1752) |
 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | [#24928](https://github.com/horizon-rust/horizon/pull/24928) | — | [#24929](https://github.com/horizon-rust/horizon/pull/24929) |
-| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | [#887](https://github.com/maboloshi/github-chinese/pull/887) | — | — |
+| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | [#887](https://github.com/maboloshi/github-chinese/pull/887) | [#902](https://github.com/maboloshi/github-chinese/pull/902) [#901](https://github.com/maboloshi/github-chinese/pull/901) [#900](https://github.com/maboloshi/github-chinese/pull/900) [#899](https://github.com/maboloshi/github-chinese/pull/899) [#898](https://github.com/maboloshi/github-chinese/pull/898) | — |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | — | [#233182](https://github.com/openclaw/openclaw/pull/233182) | — |
 | [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) | — | — | [#105](https://github.com/TapXWorld/ChinaTextbook/pull/105) |
 | [tiagonmas/Windows-Loopback-Exemption-Manager](https://github.com/tiagonmas/Windows-Loopback-Exemption-Manager) | — | [#8](https://github.com/tiagonmas/Windows-Loopback-Exemption-Manager/pull/8) | — |
 
