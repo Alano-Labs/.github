@@ -33,7 +33,7 @@ PR　<b>2</b>&nbsp;已合并　·　<b>14</b>&nbsp;进行中　·　<b>5</b>&nbs
 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | [#7048](https://github.com/clash-verge-rev/clash-verge-rev/issues/7048) | 参与讨论 | 已关闭 |
 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | [#24924](https://github.com/horizon-rust/horizon/issues/24924) | 提出 | 已关闭 |
 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | [#24925](https://github.com/horizon-rust/horizon/issues/24925) | 提出 | 已关闭 |
-| [jimuzhe/tiez-clipboard](https://github.com/jimuzhe/tiez-clipboard) | [#106](https://github.com/jimuzhe/tiez-clipboard/issues/106) | 提出 | 开放 |
+| [jimuzhe/tiez-clipboard](https://github.com/jimuzhe/tiez-clipboard) | [#106](https://github.com/jimuzhe/tiez-clipboard/issues/106) | 提出 | 已关闭 |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | [#155600](https://github.com/openclaw/openclaw/issues/155600) | 参与讨论 | 已关闭 |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | [#194337](https://github.com/openclaw/openclaw/issues/194337) | 参与讨论 | 开放 |
 
