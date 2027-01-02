@@ -4,7 +4,7 @@
 
 <p align="center">
 <b>11</b>&nbsp;个项目　·　<b>21</b>&nbsp;个 PR　·　<b>7</b>&nbsp;个 Issue<br>
-PR　<b>2</b>&nbsp;已合并　·　<b>14</b>&nbsp;进行中　·　<b>5</b>&nbsp;关闭未合并
+PR　<b>3</b>&nbsp;已合并　·　<b>14</b>&nbsp;进行中　·　<b>4</b>&nbsp;关闭未合并
 <br>Issue　<b>3</b>&nbsp;提出　·　<b>4</b>&nbsp;参与讨论
 </p>
 
@@ -45,7 +45,7 @@ PR　<b>2</b>&nbsp;已合并　·　<b>14</b>&nbsp;进行中　·　<b>5</b>&nbs
 
 **[kelivo](https://github.com/Chevey339/kelivo)**　·　[输入框首字母大写](https://github.com/Chevey339/kelivo/pull/1761) · [子智能体界面](https://github.com/Chevey339/kelivo/pull/1760) · [阅读位置恢复](https://github.com/Chevey339/kelivo/pull/1756) · [长名称换行](https://github.com/Chevey339/kelivo/pull/1755) · [自定义请求头](https://github.com/Chevey339/kelivo/pull/1754)
 
-**[github chinese](https://github.com/maboloshi/github-chinese)**　·　[#902](https://github.com/maboloshi/github-chinese/pull/902) · [#901](https://github.com/maboloshi/github-chinese/pull/901) · [#900](https://github.com/maboloshi/github-chinese/pull/900) · [#898](https://github.com/maboloshi/github-chinese/pull/898)
+**[github chinese](https://github.com/maboloshi/github-chinese)**　·　[#902](https://github.com/maboloshi/github-chinese/pull/902) · [#901](https://github.com/maboloshi/github-chinese/pull/901) · [#899](https://github.com/maboloshi/github-chinese/pull/899) · [#898](https://github.com/maboloshi/github-chinese/pull/898)
 
 **[marktext](https://github.com/marktext/marktext)**　·　[#6346](https://github.com/marktext/marktext/pull/6346)
 
@@ -65,7 +65,7 @@ PR　<b>2</b>&nbsp;已合并　·　<b>14</b>&nbsp;进行中　·　<b>5</b>&nbs
 | [AppFlowy-IO/appflowy-editor](https://github.com/AppFlowy-IO/appflowy-editor) | — | [#1265](https://github.com/AppFlowy-IO/appflowy-editor/pull/1265) | — |
 | [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | — | [#1761](https://github.com/Chevey339/kelivo/pull/1761) [#1760](https://github.com/Chevey339/kelivo/pull/1760) [#1756](https://github.com/Chevey339/kelivo/pull/1756) [#1755](https://github.com/Chevey339/kelivo/pull/1755) [#1754](https://github.com/Chevey339/kelivo/pull/1754) | [#1753](https://github.com/Chevey339/kelivo/pull/1753) [#1752](https://github.com/Chevey339/kelivo/pull/1752) |
 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | [#24928](https://github.com/horizon-rust/horizon/pull/24928) | — | [#24929](https://github.com/horizon-rust/horizon/pull/24929) |
-| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | [#887](https://github.com/maboloshi/github-chinese/pull/887) | [#902](https://github.com/maboloshi/github-chinese/pull/902) [#901](https://github.com/maboloshi/github-chinese/pull/901) [#900](https://github.com/maboloshi/github-chinese/pull/900) [#898](https://github.com/maboloshi/github-chinese/pull/898) | [#899](https://github.com/maboloshi/github-chinese/pull/899) |
+| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | [#900](https://github.com/maboloshi/github-chinese/pull/900) [#887](https://github.com/maboloshi/github-chinese/pull/887) | [#902](https://github.com/maboloshi/github-chinese/pull/902) [#901](https://github.com/maboloshi/github-chinese/pull/901) [#899](https://github.com/maboloshi/github-chinese/pull/899) [#898](https://github.com/maboloshi/github-chinese/pull/898) | — |
 | [marktext/marktext](https://github.com/marktext/marktext) | — | [#6346](https://github.com/marktext/marktext/pull/6346) | — |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | — | [#233182](https://github.com/openclaw/openclaw/pull/233182) | — |
 | [stablyai/orca](https://github.com/stablyai/orca) | — | [#90080](https://github.com/stablyai/orca/pull/90080) | — |
